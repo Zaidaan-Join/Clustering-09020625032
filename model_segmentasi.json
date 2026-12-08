@@ -1,0 +1,162 @@
+{
+ "model": "K-Means (Baseline)",
+ "kolom": [
+  "Fresh",
+  "Milk",
+  "Grocery",
+  "Frozen",
+  "Detergents_Paper",
+  "Delicassen"
+ ],
+ "mean": [
+  8.732813311705376,
+  8.121615411883598,
+  8.442204989744056,
+  7.303127575282886,
+  6.791781237592827,
+  6.671094442349846
+ ],
+ "scale": [
+  1.4689463905701883,
+  1.0794060885108425,
+  1.1102596702211363,
+  1.2804305406672798,
+  1.7075757373806077,
+  1.2924887818711503
+ ],
+ "id_cluster": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "pusat": [
+  [
+   -1.3110489666298593,
+   0.5223149945816999,
+   0.7034479933054268,
+   -1.246209744178457,
+   0.7891307596048943,
+   -0.897037658267015
+  ],
+  [
+   0.5535359321518374,
+   -0.0888016657416906,
+   -0.21725454154441626,
+   0.7521866941140918,
+   -0.33619943165139343,
+   0.47230200880868556
+  ],
+  [
+   -0.03857405881719472,
+   -0.985398401908487,
+   -0.9562892602416869,
+   -0.08278031654324085,
+   -0.9161646900773667,
+   -0.5320507284488192
+  ],
+  [
+   0.11575955492122138,
+   0.9293795700263928,
+   0.9436075476228886,
+   -0.08547701154342413,
+   0.9844617748927401,
+   0.5425680862136576
+  ]
+ ],
+ "nama_cluster": {
+  "0": "Pengeluaran rendah di hampir semua kategori",
+  "1": "Tinggi di Milk, Grocery, Detergents_Paper",
+  "2": "Tinggi di Fresh, Frozen",
+  "3": "Pengeluaran sedang / campuran"
+ },
+ "rekomendasi": {
+  "0": "Tawarkan paket produk kebersihan dan kertas sebagai pelengkap; berikan diskon volume bahan makanan dan pembelian ulang otomatis.",
+  "1": "Tawarkan paket produk beku dan penyimpanan dingin yang andal; jaga ketersediaan dan kecepatan pengiriman produk segar dengan kontrak pasokan rutin.",
+  "2": "Dorong pembelian lebih besar lewat program insentif, rekomendasi produk silang, dan survei kebutuhan pelanggan.",
+  "3": "Tawarkan paket produk kebersihan dan kertas sebagai pelengkap; tawarkan bundling produk susu dengan jadwal pengiriman berkala."
+ },
+ "jumlah": {
+  "0": 61,
+  "1": 129,
+  "2": 132,
+  "3": 118
+ },
+ "profil_rata": {
+  "0": {
+   "Fresh": 2809.0,
+   "Milk": 7062.0,
+   "Grocery": 12349.0,
+   "Frozen": 566.0,
+   "Detergents_Paper": 5343.0,
+   "Delicassen": 636.0
+  },
+  "1": {
+   "Fresh": 19374.0,
+   "Milk": 4068.0,
+   "Grocery": 4445.0,
+   "Frozen": 6184.0,
+   "Detergents_Paper": 723.0,
+   "Delicassen": 2323.0
+  },
+  "2": {
+   "Fresh": 9633.0,
+   "Milk": 1570.0,
+   "Grocery": 2072.0,
+   "Frozen": 2175.0,
+   "Detergents_Paper": 345.0,
+   "Delicassen": 585.0
+  },
+  "3": {
+   "Fresh": 11339.0,
+   "Milk": 11759.0,
+   "Grocery": 16088.0,
+   "Frozen": 1968.0,
+   "Detergents_Paper": 6806.0,
+   "Delicassen": 2164.0
+  }
+ },
+ "rata_semua": {
+  "Fresh": 12000.0,
+  "Milk": 5796.0,
+  "Grocery": 7951.0,
+  "Frozen": 3072.0,
+  "Detergents_Paper": 2881.0,
+  "Delicassen": 1525.0
+ },
+ "perbandingan": [
+  {
+   "Algoritma": "K-Means (Baseline)",
+   "Jumlah cluster": 4,
+   "Silhouette": 0.28,
+   "DBI": 1.25,
+   "Noise (%)": 0.0,
+   "Cluster terkecil (%)": 13.9,
+   "Cluster terbesar (%)": 34.5,
+   "Kemurnian Channel (%)": 78.4,
+   "Bisa prediksi pelanggan baru": "Ya"
+  },
+  {
+   "Algoritma": "Hierarchical (Ward)",
+   "Jumlah cluster": 4,
+   "Silhouette": 0.26,
+   "DBI": 1.3,
+   "Noise (%)": 0.0,
+   "Cluster terkecil (%)": 10.0,
+   "Cluster terbesar (%)": 42.0,
+   "Kemurnian Channel (%)": 76.5,
+   "Bisa prediksi pelanggan baru": "Tidak"
+  },
+  {
+   "Algoritma": "DBSCAN",
+   "Jumlah cluster": 2,
+   "Silhouette": 0.35,
+   "DBI": 1.1,
+   "Noise (%)": 25.4,
+   "Cluster terkecil (%)": 3.0,
+   "Cluster terbesar (%)": 71.6,
+   "Kemurnian Channel (%)": 82.1,
+   "Bisa prediksi pelanggan baru": "Tidak"
+  }
+ ]
+}
